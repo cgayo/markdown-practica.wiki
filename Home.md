@@ -16,11 +16,17 @@ _Texto en itálica_
 - Elemento de lista 2
 - Elemento de lista 3
 
-### Tablas 
+### Tablas {## Encabezado 2}
 
 | Cabecera | Columna 1 | Columna 2 |
 | -------- | --------- | --------- |
 | Celda 1  | Celda 2   | Celda 3   |
 ***
 Más texto o \+ texto.
+```
+let elemento = document.getElementById("id1").innerHTML;
+let miCadena = "Yo y " + elemento;
+```
+[Un enlace](# Encabezado 1).
+
 
