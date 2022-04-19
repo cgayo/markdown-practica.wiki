@@ -4,4 +4,4 @@
 
 _Texto en itálica_
 
-*Texto en negrita*
+**Texto en negrita**
