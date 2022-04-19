@@ -27,6 +27,5 @@ Más texto o \+ texto.
 let elemento = document.getElementById("id1").innerHTML;
 let miCadena = "Yo y " + elemento;
 ```
-[Un enlace](# Encabezado 1).
-
+[Un enlace](https://www.google.com "Google").
 
