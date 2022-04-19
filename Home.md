@@ -1,4 +1,4 @@
-% César Gayo Profesor
+%César Gayo Profesor
 
 # Encabezado 1
 
